@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BLR/560 — Bengaluru Pincode Board</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <div class="board">
+    <div class="board-top">
+      <div>
+        <div class="board-eyebrow">India Post · PIN Zone 560</div>
+        <div class="board-title">Namma <span class="code-mark">PIN</span> Board</div>
+        <div class="board-sub">Look up any Bengaluru postal code by area, or an area by its code. Tap ★ to pin a locality — it's saved to the database on the server.</div>
+      </div>
+      <button class="fav-toggle" id="favToggle" type="button">★ Saved (<span id="favCount">0</span>)</button>
+    </div>
+
+    <div class="search-row">
+      <span class="search-icon">⌕</span>
+      <input id="searchInput" type="text" placeholder="Try “Koramangala”, “Whitefield”, or “560103”…" autocomplete="off">
+    </div>
+
+    <div class="zones" id="zoneTabs"></div>
+  </div>
+
+  <div class="status-row">
+    <span id="statusText">Loading board…</span>
+    <span id="liveDot" class="blink">● API live</span>
+  </div>
+
+  <div class="rows" id="rows"></div>
+
+  <footer>
+    Served from a local Express API backed by SQLite. Data compiled for quick reference from India Post &amp; public
+    directories — verify official codes at
+    <a href="https://www.indiapost.gov.in" target="_blank" rel="noopener">indiapost.gov.in</a> before shipping anything important.
+  </footer>
+</div>
+
+<script src="/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "bangalore-pincode-explorer",
+  "version": "1.0.0",
+  "description": "Full-stack Bengaluru pincode <-> area lookup with an Express API and a SQLite database.",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2"
+  },
+  "license": "MIT"
+}

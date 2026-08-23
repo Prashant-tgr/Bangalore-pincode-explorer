@@ -1,0 +1,4 @@
+node_modules/
+server/pincodes.db
+*.log
+.DS_Store
